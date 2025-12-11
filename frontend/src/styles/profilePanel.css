@@ -1,0 +1,18 @@
+.section-card {
+  background: #181818;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.25);
+  border: 1px solid #222;
+}
+
+.section-card h3 {
+  color: #e50914;
+  text-shadow: 0 0 8px #e50914;
+  margin-bottom: 15px;
+}
+
+.section-card p {
+  font-size: 16px;
+  margin-bottom: 8px;
+}

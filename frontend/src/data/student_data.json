@@ -1,0 +1,10 @@
+{
+  "students": [
+    { "id": 1, "name": "Ali", "last15Days": 5, "opened": 3, "viewed": 2 },
+    { "id": 2, "name": "Ayşe", "last15Days": 7, "opened": 7, "viewed": 7 },
+    { "id": 3, "name": "Mehmet", "last15Days": 2, "opened": 1, "viewed": 1 },
+    { "id": 4, "name": "Zeynep", "last15Days": 0, "opened": 0, "viewed": 0 },
+    { "id": 5, "name": "Hasan", "last15Days": 4, "opened": 2, "viewed": 2 },
+    { "id": 6, "name": "Elif", "last15Days": 6, "opened": 5, "viewed": 5 }
+  ]
+}

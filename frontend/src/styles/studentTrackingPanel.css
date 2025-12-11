@@ -1,0 +1,11 @@
+.student-tracking-panel { color:#f5f5f5; padding:20px; background:#050505; border-radius:10px; }
+.student-tracking-panel h2 { color:#e50914; margin-bottom:15px; }
+.filters { display:flex; gap:10px; margin-bottom:20px; }
+.filters input { padding:8px 12px; border-radius:6px; border:1px solid #333; background:#111; color:#f5f5f5; }
+.log-table { overflow-x:auto; margin-bottom:30px; }
+.log-table table { width:100%; border-collapse:collapse; }
+.log-table th, .log-table td { border:1px solid #333; padding:8px 12px; text-align:center; }
+.log-table th { background:#111; color:#e50914; }
+.log-table tr:hover { background:rgba(255,0,0,0.1); }
+
+.chart-container { width:100%; max-width:1200px; margin:0 auto; }

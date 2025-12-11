@@ -1,0 +1,59 @@
+/* Admin panel özel stilleri */
+.admin-container {
+  padding: 20px;
+  background: #111111;
+  color: #fff;
+  border-radius: 12px;
+}
+
+.admin-container h2 {
+  color: #e50914;
+  margin-bottom: 20px;
+}
+
+.add-user {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-user input, .add-user select {
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  background: #222;
+  color: #fff;
+}
+
+.add-user button {
+  padding: 6px 10px;
+  background: #e50914;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #222;
+}
+
+th {
+  background: #222;
+}
+
+button {
+  padding: 4px 8px;
+  margin-left: 5px;
+  background: #e50914;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+}

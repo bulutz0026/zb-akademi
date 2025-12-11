@@ -1,0 +1,158 @@
+/* === GENEL ARKA PLAN === */
+body {
+  background: #0f0f0f;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* === MODÜLLER === */
+
+.module-container {
+  padding: 25px;
+}
+
+.module-title {
+  font-size: 26px;
+  color: #e50914;
+  text-shadow: 0 0 10px #e50914;
+  margin-bottom: 20px;
+}
+
+/* Arama kutusu */
+.module-search {
+  width: 100%;
+  max-width: 350px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #e50914;
+  background: #1a1a1a;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.module-search:focus {
+  border-color: #ff1a2b;
+  box-shadow: 0 0 10px #ff1a2b;
+}
+
+/* Modül listesi grid yapısı */
+.module-grid {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* Modül kartı */
+.module-card {
+  background: #151515;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #222;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.15);
+}
+
+.module-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px rgba(229, 9, 20, 0.35);
+}
+
+.module-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-open {
+  color: #00ff99;
+  font-weight: bold;
+}
+
+.status-closed {
+  color: #ff3b3b;
+  font-weight: bold;
+}
+
+.module-description {
+  margin: 12px 0;
+  font-size: 14px;
+  color: #ccc;
+}
+
+/* Modül butonu */
+.module-btn {
+  background: #e50914;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  color: white;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.module-btn:hover {
+  background: #ff1a2b;
+  box-shadow: 0 0 10px #e50914;
+}
+
+.empty-text {
+  color: #aaa;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+/* === PROFİL === */
+
+.profile-container {
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-card {
+  background: #151515;
+  border: 1px solid #222;
+  padding: 30px;
+  border-radius: 16px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 0 18px rgba(229, 9, 20, 0.35);
+}
+
+.profile-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 2px solid #e50914;
+}
+
+.profile-name {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.profile-role {
+  color: #e50914;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.profile-info-box {
+  background: #1b1b1b;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+  border: 1px solid #333;
+}
+
+.profile-info-box p {
+  margin: 8px 0;
+}

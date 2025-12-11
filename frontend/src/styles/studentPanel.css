@@ -1,0 +1,89 @@
+.student-report-panel {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: #fff;
+  padding: 2rem;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100%;
+}
+
+.student-report-panel h2 {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.student-report-panel p {
+  color: #ccc;
+  margin-bottom: 1.5rem;
+}
+
+.buttons-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.buttons-column button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(6px); /* glass efekti */
+  padding: 0.7rem 1rem;
+  border-radius: 14px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.buttons-column button.active,
+.buttons-column button:hover {
+  background: rgba(255, 0, 0, 0.25);
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.6), 0 4px 20px rgba(255, 0, 0, 0.3);
+  transform: scale(1.05);
+}
+
+.report-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.student-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px); /* glass efekt */
+  padding: 1.2rem;
+  border-radius: 18px;
+  flex: 1 1 220px;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px rgba(255, 0, 0, 0.6), 0 8px 25px rgba(255, 0, 0, 0.3);
+}
+
+.personal-view, .general-view, .total-view {
+  width: 100%;
+}
+
+.reset-card {
+  width: 100%;
+  padding: 1.5rem;
+  background: rgba(255, 0, 0, 0.2);
+  border-radius: 18px;
+  text-align: center;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 0 18px rgba(255, 0, 0, 0.7), 0 4px 25px rgba(255, 0, 0, 0.3);
+  animation: pop 0.5s ease-out;
+  margin-top: 1rem;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.8); opacity: 0; }
+  50% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); }
+}

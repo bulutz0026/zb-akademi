@@ -1,0 +1,92 @@
+.topic-code-container {
+  padding: 20px;
+  color: white;
+  background: #0d0d0d;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.topic-code-container h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #e50914;
+  text-shadow: 0 0 10px #e50914aa;
+}
+
+.add-box {
+  display: flex;
+  gap: 10px;
+  background: #111;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px #000;
+}
+
+.add-box input {
+  flex: 1;
+  padding: 10px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: white;
+  border-radius: 8px;
+  outline: none;
+}
+
+.add-box button {
+  background: #e50914;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.add-box button:hover {
+  background: #b20710;
+}
+
+.codes-list {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.code-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #141414;
+  padding: 14px;
+  border-radius: 10px;
+  border-left: 4px solid #e50914;
+  box-shadow: 0 0 8px #000;
+}
+
+.code-label {
+  color: #e50914;
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.code-link {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  color: #e50914;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  color: #ff1e1e;
+  transform: scale(1.2);
+}

@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-10 01:41:34",
+  "summary": {
+    "generated_at": "2025-12-10 01:41:34",
+    "n_days": 15,
+    "total_reports_last_n": 1,
+    "tracked_users": 1
+  },
+  "students": [
+    {
+      "name": "BULUTSS",
+      "telegram_id": 999152527,
+      "sheet_id": "10Q7fW4f5Mkgw4KjtJp0mFC8oSSoawxIcgfpYYYX1Yns",
+      "last_report_time": "2025-12-10 01:41:34",
+      "total_reports_last_n": 1,
+      "opened_last_n": 0,
+      "acked_last_n": 0,
+      "solutions_last_n": 0,
+      "modules": {
+        "Görüşme Kayıt": 1
+      },
+      "badge": "🔵"
+    }
+  ],
+  "raw_students": [
+    {
+      "name": "BULUTSS",
+      "date": null,
+      "module": null
+    },
+    {
+      "name": "BULUTSS",
+      "date": "DENEME",
+      "module": null
+    },
+    {
+      "name": "BULUTSS",
+      "date": "TEST",
+      "module": null
+    },
+    {
+      "name": "BULUTSS",
+      "date": "Tarih",
+      "module": "Görüşme Kayıt"
+    },
+    {
+      "name": "BULUTSS",
+      "date": "2.11.2025",
+      "module": "https://prnt.sc/0WGKcTIgpnsF"
+    }
+  ]
+}

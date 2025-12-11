@@ -1,0 +1,94 @@
+.user-management-container {
+  padding: 25px;
+  color: #fff;
+  background: #0f0f0f;
+  min-height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.user-management-container h2 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #e50914;
+  text-shadow: 0 0 10px #e50914;
+}
+
+.add-user-card {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.add-user-card input, .add-user-card select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: #fff;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.add-user-card input:focus, .add-user-card select:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 8px #e50914;
+}
+
+.add-user-card button {
+  padding: 10px 16px;
+  background: #e50914;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.add-user-card button:hover {
+  background: #ff1a2b;
+  box-shadow: 0 0 12px #ff1a2b;
+}
+
+.users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.user-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #181818;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid #222;
+  box-shadow: 0 0 12px rgba(229,9,20,0.25);
+}
+
+.user-card:hover {
+  background: #252525;
+}
+
+.delete-btn {
+  background: #ff1a2b;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #e50914;
+  box-shadow: 0 0 10px #ff1a2b;
+}
+
+.empty {
+  color: #aaa;
+}
